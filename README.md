@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main(){
-
+printf("25331A05E9\n");
 char str1[100], str2[50];
     int i = 0, j = 0;
 
